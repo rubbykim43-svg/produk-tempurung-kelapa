@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produk Kreatif Tempurung Kelapa</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial,sans-serif}
+body{background:#f3f7ee;color:#2f3e1f;scroll-behavior:smooth}
+
+/* ANIMASI */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes float{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+  100%{transform:translateY(0)}
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,#6fa34d,#a5d06f);
+  color:#fff;
+  text-align:center;
+  padding:90px 20px;
+  border-bottom-left-radius:60px;
+  border-bottom-right-radius:60px;
+}
+header h1{font-size:2.6rem;animation:fadeUp 1s}
+header p{max-width:650px;margin:15px auto;animation:fadeUp 1.4s}
+
+/* SECTION */
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:60px 20px;
+  animation:fadeUp 1s;
+}
+.title{
+  text-align:center;
+  font-size:1.9rem;
+  margin-bottom:35px;
+  color:#4e6b2a;
+}
+
+/* ABOUT */
+.about{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+.box{
+  background:#fff;
+  padding:25px;
+  border-radius:25px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+  transition:.3s;
+}
+.box:hover{transform:translateY(-8px)}
+
+/* PRODUK */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+.card{
+  background:#fff;
+  border-radius:25px;
+  padding:30px 20px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+  transition:.4s;
+  cursor:pointer;
+}
+.card:hover{transform:translateY(-12px) scale(1.05)}
+.icon{
+  font-size:70px;
+  margin-bottom:15px;
+  animation:float 3s ease-in-out infinite;
+}
+
+/* KEUNGGULAN */
+.benefits{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+.benefit{
+  background:#eaf5e1;
+  padding:25px;
+  border-radius:25px;
+  text-align:center;
+  animation:float 4s ease-in-out infinite;
+}
+
+/* CTA */
+.cta{
+  background:#7cb342;
+  color:#fff;
+  padding:60px 20px;
+  border-radius:40px;
+  text-align:center;
+}
+
+/* FOOTER */
+footer{
+  background:#dcedc8;
+  text-align:center;
+  padding:30px;
+  font-size:.85rem;
+  color:#3e4e2c;
+}
+
+/* POPUP */
+.popup{
+  position:fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  background:rgba(0,0,0,.5);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:99;
+}
+.popup-content{
+  background:#fff;
+  padding:30px;
+  border-radius:25px;
+  max-width:380px;
+  text-align:center;
+  animation:fadeUp .5s;
+}
+.close{
+  margin-top:20px;
+  padding:10px 25px;
+  border:none;
+  border-radius:20px;
+  background:#7cb342;
+  color:#fff;
+}
+
+/* WA BUTTON */
+.wa{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#fff;
+  padding:14px 18px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+  animation:float 2s infinite;
+  z-index:100;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Produk Kreatif Tempurung Kelapa</h1>
+  <p>Dari alam kembali ke alam. Produk ramah lingkungan bernilai estetika dan ekonomi.</p>
+</header>
+
+<section>
+  <h2 class="title">Tentang Produk</h2>
+  <div class="about">
+    <div class="box">
+      <h3>🌿 Latar Belakang</h3>
+      <p>Tempurung kelapa yang sering terbuang diolah menjadi produk kreatif bernilai guna dan jual.</p>
+    </div>
+    <div class="box">
+      <h3>🎯 Tujuan</h3>
+      <p>Menumbuhkan kreativitas, kepedulian lingkungan, dan jiwa kewirausahaan.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="title">Produk Unggulan</h2>
+  <div class="products">
+    <div class="card" onclick="showPopup('Pot Bunga Tempurung Kelapa','Pot bunga alami dengan tampilan estetik dan cocok untuk dekorasi.')">
+      <div class="icon">🌱</div>
+      <h3>Pot Bunga</h3>
+      <p>Media tanam alami dan estetik.</p>
+    </div>
+
+    <div class="card" onclick="showPopup('Gelas Tempurung Kelapa','Gelas unik berbahan tempurung kelapa, aman dan ramah lingkungan.')">
+      <div class="icon">🥥</div>
+      <h3>Gelas</h3>
+      <p>Unik, alami, dan bernilai jual.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="title">Keunggulan Produk</h2>
+  <div class="benefits">
+    <div class="benefit">♻️ Ramah Lingkungan</div>
+    <div class="benefit">🖐️ Handmade</div>
+    <div class="benefit">✨ Estetis</div>
+    <div class="benefit">💰 Peluang Usaha</div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Tertarik dengan Produk Kami?</h2>
+  <p>Hubungi kami melalui WhatsApp untuk informasi dan pemesanan.</p>
+</section>
+
+<footer>
+  © 2026 TEAM SOLID 4<br>
+  Hak Cipta Dilindungi Undang-Undang<br>
+  Untuk tugas Produk Kreatif dan Kewirausahaan
+</footer>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <h3 id="pTitle"></h3>
+    <p id="pText"></p>
+    <button class="close" onclick="closePopup()">Tutup</button>
+  </div>
+</div>
+
+<!-- WHATSAPP -->
+<a class="wa" href="https://wa.me/6281239201044" target="_blank">
+  💬 WhatsApp Kami
+</a>
+
+<script>
+function showPopup(title,text){
+  document.getElementById('pTitle').innerText=title;
+  document.getElementById('pText').innerText=text;
+  document.getElementById('popup').style.display='flex';
+}
+function closePopup(){
+  document.getElementById('popup').style.display='none';
+}
+</script>
+
+</body>
+  </html>
