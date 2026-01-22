@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -143,20 +143,26 @@ footer{
   color:#fff;
 }
 
-/* WA BUTTON */
+/* WHATSAPP */
 .wa{
   position:fixed;
-  bottom:20px;
   right:20px;
-  background:#25D366;
-  color:#fff;
   padding:14px 18px;
   border-radius:50px;
+  color:#fff;
   text-decoration:none;
   font-weight:bold;
   box-shadow:0 8px 20px rgba(0,0,0,.25);
   animation:float 2s infinite;
   z-index:100;
+}
+.wa1{
+  bottom:20px;
+  background:#25D366;
+}
+.wa2{
+  bottom:80px;
+  background:#128C7E;
 }
 </style>
 </head>
@@ -185,16 +191,16 @@ footer{
 <section>
   <h2 class="title">Produk Unggulan</h2>
   <div class="products">
-    <div class="card" onclick="showPopup('Pot Bunga Tempurung Kelapa','Pot bunga alami dengan tampilan estetik dan cocok untuk dekorasi.')">
+    <div class="card" onclick="showPopup('Pot Bunga Tempurung Kelapa','Pot bunga alami dengan tampilan estetik dan cocok untuk dekorasi rumah maupun taman.')">
       <div class="icon">🌱</div>
       <h3>Pot Bunga</h3>
       <p>Media tanam alami dan estetik.</p>
     </div>
 
-    <div class="card" onclick="showPopup('Gelas Tempurung Kelapa','Gelas unik berbahan tempurung kelapa, aman dan ramah lingkungan.')">
+    <div class="card" onclick="showPopup('Gelas Tempurung Kelapa','Gelas unik berbahan tempurung kelapa, ramah lingkungan dan bernilai jual.')">
       <div class="icon">🥥</div>
       <h3>Gelas</h3>
-      <p>Unik, alami, dan bernilai jual.</p>
+      <p>Unik, alami, dan bernilai ekonomi.</p>
     </div>
   </div>
 </section>
@@ -217,7 +223,10 @@ footer{
 <footer>
   © 2026 TEAM SOLID 4<br>
   Hak Cipta Dilindungi Undang-Undang<br>
-  Untuk tugas Produk Kreatif dan Kewirausahaan
+  Untuk tugas Produk Kreatif dan Kewirausahaan<br><br>
+  📞 Kontak:<br>
+  +62 812-3920-1044<br>
+  +62 812-3607-7572
 </footer>
 
 <!-- POPUP -->
@@ -229,9 +238,13 @@ footer{
   </div>
 </div>
 
-<!-- WHATSAPP -->
-<a class="wa" href="https://wa.me/6281239201044" target="_blank">
-  💬 WhatsApp Kami
+<!-- WHATSAPP BUTTONS -->
+<a class="wa wa1" href="https://wa.me/6281239201044" target="_blank">
+  💬 WhatsApp Admin 1
+</a>
+
+<a class="wa wa2" href="https://wa.me/6281236077572" target="_blank">
+  💬 WhatsApp Admin 2
 </a>
 
 <script>
@@ -246,4 +259,4 @@ function closePopup(){
 </script>
 
 </body>
-  </html>
+</html>
